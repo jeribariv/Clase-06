@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Incidencias</title>
+</head>
+<body>
+
+<h2>Formulario de Reporte de Incidencias de Red</h2>
+
+<form action="/action_page.php" 
+method="POST"
+enctype="multipart/form-data">
+
+    <label for="codigo">Buscar ID de Equipo:</label><br>
+    <input type="search" id="codigo" name="codigo"
+    placeholder="PC-001"><br><br>
+
+    <label for="evidencia">Seleccionar Captura del Error (Imágenes):</label><br>
+    <input type="file" id="evidencia" name="evidencia"
+    accept=".jpg, .png"><br><br>
+
+    <label for="prioridad">Prioridad</label><br>
+
+    <select id="prioridad" name="prioridad">
+
+    <option value="alta">Urgente</option>
+    <option value="baja">Baja</option>
+
+    </select><br><br>
+
+    <input type="submit" value="Enviar Reporte">
+
+</form>
+
+</body>
+</html>

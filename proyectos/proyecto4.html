@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Inscripción de Paciente</title>
+</head>
+<body>
+
+<h2>Inscripción de Pacientes</h2>
+
+<form action="/action_page.php">
+
+    <fieldset>
+        <legend>Datos Personales</legend>
+
+        <label for="nombre">Nombre Completo:</label><br>
+        <input type="text" id="nombre" name="nombre"
+        placeholder="Ingrese su nombre completo" required><br><br>
+
+        <label for="dni">DNI:</label><br>
+        <input type="text" id="dni" name="dni"
+        pattern="[0-9]{8}"
+        placeholder="Ingrese 8 números" required><br><br>
+
+        <label for="fecha">Fecha de Nacimiento:</label><br>
+        <input type="date" id="fecha" name="fecha"><br><br>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Historial Médico</legend>
+
+        <label for="contacto">Contacto de Emergencia:</label><br>
+
+        <input type="tel" id="contacto" name="contacto"
+        placeholder="987654321"><br><br>
+
+    </fieldset>
+
+    <br>
+    
+    <fieldset>
+        <legend>Documentación</legend>
+
+        <label for="archivo">Adjuntar Seguro (PDF):</label><br>
+
+        <input type="file" id="archivo" name="archivo"><br><br>
+
+    </fieldset>
+
+    <br>
+
+    <input type="submit" value="Registrar Paciente">
+
+</form>
+
+</body>
+</html>

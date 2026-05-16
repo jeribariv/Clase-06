@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechConf 2026</title>
+</head>
+<body>
+
+<h2>Registro para TechConf 2026</h2>
+
+<form action="/action_page.php">
+
+    <label for="nombre">Nombre Completo:</label><br>
+    <input type="text" id="nombre" name="nombre"
+    placeholder="Ingresa tu nombre completo" required><br><br>
+
+    <label for="email">Correo Electrónico:</label><br>
+    <input type="email" id="email" name="email"
+    placeholder="ejemplo@gmail.com" required><br><br>
+
+    <label for="perfil">Perfil LinkedIn/GitHub:</label><br>
+    <input type="url" id="perfil" name="perfil"
+    placeholder="https://github.com/usuario" required><br><br>
+
+    <label for="charlas">Selecciona Categoria de Charla:</label><br>
+    <select id="charlas" name="charlas">
+
+        <optgroup label="Frontend">
+            <option>HTML y CSS Moderno</option>
+            <option>JavaScript Avanzado</option>
+        </optgroup>
+
+        <optgroup label="Backend">
+            <option>Node.js y APIs</option>
+            <option>Base de Datos SQL</option>
+        </optgroup>
+
+    </select><br><br>
+
+    <p>Talleres de interés:</p>
+
+    <input type="checkbox" id="taller1" name="taller1">
+    <label for="taller1">Inteligencia Artificial</label><br>
+
+    <input type="checkbox" id="taller2" name="taller2">
+    <label for="taller2">Ciberseguridad</label><br>
+
+    <input type="submit" value="Registrarse">
+
+</form>
+
+</body>
+</html>
